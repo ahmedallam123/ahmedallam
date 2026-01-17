@@ -1,0 +1,114 @@
+[
+  {
+    "id": "alarm-annunciator",
+    "title": "Alarm Annunciator System",
+    "category": "industrial",
+    "categoryLabel": "Industrial",
+    "shortDescription": "Advanced alarm monitoring and annunciation system with touchscreen interface for industrial applications.",
+    "fullDescription": "<p>The Alarm Annunciator System is a comprehensive industrial monitoring solution designed for process control applications. It features a modern touchscreen HMI that allows operators to easily monitor, acknowledge, and manage multiple alarm points.</p><p>The system supports configurable alarm sequences, horn silence functions, and first-up indication to identify the initiating alarm in a sequence. Communication with other systems is achieved through RS485/Modbus protocols.</p>",
+    "technologies": ["STM32", "HMI", "RS485", "Modbus", "Touchscreen"],
+    "role": "Lead Developer - System architecture, firmware development, and HMI design",
+    "thumbnail": "docs/Voltx_Projects/Alarm_Annunciator/Pictures/7O3A0031.png.webp",
+    "images": [
+      "docs/Voltx_Projects/Alarm_Annunciator/Pictures/7O3A0031.png.webp",
+      "docs/Voltx_Projects/Alarm_Annunciator/Pictures/IMG-20250213-WA0014.jpg",
+      "docs/Voltx_Projects/Alarm_Annunciator/Pictures/IMG-20250213-WA0035.jpg",
+      "docs/Voltx_Projects/Alarm_Annunciator/Pictures/b641eb63-e604-4423-922d-08310f441ffd.jpg"
+    ],
+    "videos": []
+  },
+  {
+    "id": "hipot-tester",
+    "title": "Hipot Tester",
+    "category": "industrial",
+    "categoryLabel": "Industrial",
+    "shortDescription": "High voltage insulation tester with multi-color touchscreen display for electrical safety testing.",
+    "fullDescription": "<p>A professional-grade high voltage insulation tester (Hipot) designed for electrical safety testing of cables, motors, transformers, and other electrical equipment.</p><p>Features include programmable test sequences, automatic pass/fail indication, and a 4.3-inch color touchscreen for intuitive operation. The compact design (300x260x220mm) makes it portable for field testing applications.</p>",
+    "technologies": ["STM32", "Power Electronics", "HMI", "Safety Systems", "High Voltage"],
+    "role": "Full system development including high voltage circuits and safety systems",
+    "thumbnail": "docs/Voltx_Projects/Hipot/Pictures/0a22de79-1ffd-4a97-a15a-68161f28faa8.jfif",
+    "images": [
+      "docs/Voltx_Projects/Hipot/Pictures/0a22de79-1ffd-4a97-a15a-68161f28faa8.jfif",
+      "docs/Voltx_Projects/Hipot/Pictures/41386301-93bd-46b9-9f58-38e6e67b2876.jfif"
+    ],
+    "videos": []
+  },
+  {
+    "id": "primary-injection",
+    "title": "Primary Injection Tester",
+    "category": "industrial",
+    "categoryLabel": "Industrial",
+    "shortDescription": "High current primary injection test system for testing circuit breakers and protection relays.",
+    "fullDescription": "<p>A high current primary injection test system designed for testing circuit breakers, protection relays, and current transformers. The system provides precise current control with accurate measurement capabilities.</p><p>Used in electrical substations and manufacturing facilities for commissioning and maintenance testing of protective equipment.</p>",
+    "technologies": ["STM32", "Power Electronics", "Current Control", "Protection Testing"],
+    "role": "Hardware and firmware development",
+    "thumbnail": "docs/Voltx_Projects/Alarm_Annunciator/Pictures/IMG-20250915-WA0095.jpg",
+    "images": [],
+    "videos": []
+  },
+  {
+    "id": "loadbank",
+    "title": "Loadbank Controller",
+    "category": "power",
+    "categoryLabel": "Power Systems",
+    "shortDescription": "Intelligent load bank control system for testing generators and UPS equipment.",
+    "fullDescription": "<p>An intelligent load bank control system designed for testing generators, UPS systems, and power supplies. Features automatic load stepping, comprehensive monitoring, and data logging capabilities.</p><p>Communication interfaces include CAN bus and Modbus for integration with building management systems and remote monitoring platforms.</p>",
+    "technologies": ["STM32", "CAN Bus", "Modbus", "Power Monitoring", "Data Logging"],
+    "role": "System architecture and control firmware development",
+    "thumbnail": "docs/Voltx_Projects/Alarm_Annunciator/Pictures/IMG-20250915-WA0080.jpg",
+    "images": [],
+    "videos": []
+  },
+  {
+    "id": "power-supply-truck",
+    "title": "Mobile Power Supply Unit",
+    "category": "power",
+    "categoryLabel": "Power Systems",
+    "shortDescription": "Mobile power supply system for field testing applications.",
+    "fullDescription": "<p>A mobile power supply system designed for field testing applications. Provides stable, adjustable power output with comprehensive protection and monitoring features.</p><p>The rugged design is suitable for outdoor use in various environmental conditions.</p>",
+    "technologies": ["Power Electronics", "STM32", "Protection Systems", "Mobile Design"],
+    "role": "Power system design and control development",
+    "thumbnail": "docs/Voltx_Projects/Alarm_Annunciator/Pictures/IMG-20250915-WA0126.jpg",
+    "images": [],
+    "videos": []
+  },
+  {
+    "id": "ups-controller",
+    "title": "UPS Controller",
+    "category": "power",
+    "categoryLabel": "Power Systems",
+    "shortDescription": "Uninterruptible power supply controller with battery management.",
+    "fullDescription": "<p>An uninterruptible power supply controller featuring battery management, automatic transfer switching, and comprehensive status monitoring for critical power applications.</p><p>Designed for high reliability with multiple safety features and communication interfaces for remote monitoring.</p>",
+    "technologies": ["STM32", "Battery Management", "Inverter Control", "Power Electronics"],
+    "role": "Firmware and power electronics design",
+    "thumbnail": "docs/Voltx_Projects/Alarm_Annunciator/Pictures/IMG-20250317-WA0010.jpg",
+    "images": [],
+    "videos": []
+  },
+  {
+    "id": "medical-monitor",
+    "title": "Medical Monitoring System",
+    "category": "medical",
+    "categoryLabel": "Medical",
+    "shortDescription": "Healthcare monitoring device with sensor integration and data logging.",
+    "fullDescription": "<p>A healthcare monitoring device with sensor integration, data logging, and alarm capabilities. Designed to meet medical device safety and regulatory requirements.</p><p>Features include patient data storage, trending, and connectivity options for integration with hospital information systems.</p>",
+    "technologies": ["STM32", "Sensors", "Medical Standards", "Data Logging"],
+    "role": "Full product development",
+    "thumbnail": "docs/Voltx_Projects/Alarm_Annunciator/Pictures/IMG-20250225-WA0024.jpg",
+    "images": [],
+    "videos": []
+  },
+  {
+    "id": "ev-charger",
+    "title": "EV Charging Controller",
+    "category": "power",
+    "categoryLabel": "Power Systems",
+    "shortDescription": "Electric vehicle charging controller with communication protocols.",
+    "fullDescription": "<p>An electric vehicle charging controller with communication protocols, safety interlocks, and metering capabilities for AC charging applications.</p><p>Supports standard EV charging protocols and includes features for user authentication and billing integration.</p>",
+    "technologies": ["STM32", "Power Electronics", "EV Standards", "Communication Protocols"],
+    "role": "Control system development",
+    "thumbnail": "docs/Voltx_Projects/Hipot/Pictures/41386301-93bd-46b9-9f58-38e6e67b2876.jfif",
+    "images": [],
+    "videos": []
+  }
+]
